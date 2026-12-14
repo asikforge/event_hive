@@ -1,1 +1,0 @@
-{"version":3,"file":"booking.interface.d.ts","sourceRoot":"","sources":["../../../src/modules/booking/booking.interface.ts"],"names":[],"mappings":"AAAA,MAAM,WAAW,gBAAgB;IAC7B,QAAQ,EAAC,MAAM,CAAC;IAChB,cAAc,EAAC,MAAM,CAAA;CACxB;AAED,MAAM,WAAW,aAAc,SAAQ,gBAAgB;IACnD,WAAW,EAAC,MAAM,CAAC;IACnB,WAAW,EAAC,MAAM,CAAA;CACrB"}

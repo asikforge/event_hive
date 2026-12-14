@@ -1,1 +1,0 @@
-{"version":3,"file":"type.d.ts","sourceRoot":"","sources":["../../src/types/type.ts"],"names":[],"mappings":"AAAA,MAAM,MAAM,IAAI,GAAG,WAAW,GAAG,UAAU,CAAA;AAC3C,MAAM,WAAW,WAAW;IAC1B,EAAE,EAAE,MAAM,CAAC;IACX,IAAI,EAAE,IAAI,CAAC;CACZ;AACD,eAAO,MAAM,SAAS;aAClB,SAAS,EAAC,WAAW;aACrB,QAAQ,EAAC,UAAU;CACb,CAAA"}
